@@ -1,0 +1,24 @@
+=== t = 0.1620 us
+vsdbabysoc_tb.uut.RV_TO_DAC
+  pre-synth  : xxxxxxxxxx  (contains X/Z)   (last change at 0.0 us)
+  post-synth : xxxxxxxxxx  (contains X/Z)   (last change at 0.0 us)
+  pre-synth  : 0   (last change at 0.0 us)
+  post-synth : 0   (last change at 0.0 us)
+=== t = 0.1625 us
+vsdbabysoc_tb.uut.RV_TO_DAC
+  pre-synth  : 0000010001  (dec 17, hex 0x11)   (last change at 0.1625 us)
+  post-synth : xxxxxxxxxx  (contains X/Z)   (last change at 0.0 us)
+  pre-synth  : 0   (last change at 0.0 us)
+  post-synth : 0   (last change at 0.0 us)
+=== t = 0.1635 us
+vsdbabysoc_tb.uut.RV_TO_DAC
+  pre-synth  : 0000010001  (dec 17, hex 0x11)   (last change at 0.1625 us)
+  post-synth : 0000010001  (dec 17, hex 0x11)   (last change at 0.1635 us)
+  pre-synth  : 0   (last change at 0.0 us)
+  post-synth : 0   (last change at 0.0 us)
+=== t = 0.1645 us
+vsdbabysoc_tb.uut.RV_TO_DAC
+  pre-synth  : 0000010001  (dec 17, hex 0x11)   (last change at 0.1625 us)
+  post-synth : 0000010001  (dec 17, hex 0x11)   (last change at 0.1635 us)
+  pre-synth  : 0   (last change at 0.0 us)
+  post-synth : 0   (last change at 0.0 us)

@@ -1,0 +1,12 @@
+Checkpoint t = 61.32 us
+
+vsdbabysoc_tb.uut.RV_TO_DAC
+  pre-synth  : 0000011100  (dec 28, hex 0x1C)   (last change at 61.232188 us)
+  post-synth : 0000011100  (dec 28, hex 0x1C)   (last change at 61.233188 us)
+  -> MATCH
+
+vsdbabysoc_tb.OUT
+  pre-synth  : 0   (last change at 54.609396 us)
+  post-synth : 0   (last change at 54.610395999999994 us)
+  -> MATCH
+

@@ -1,0 +1,73 @@
+OpenSTA 3.2.0 e360333b21 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+=== SETUP (max) ===
+Startpoint: _10277_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _10321_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _10277_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   1.4926    1.4926 v _10277_/Q (sky130_fd_sc_hd__dfxtp_1)
+  21.4241   22.9167 ^ _4607_/Y (sky130_fd_sc_hd__nor4_1)
+  12.1284   35.0451 v _4821_/Y (sky130_fd_sc_hd__a31oi_1)
+  32.1939   67.2389 ^ _6259_/Y (sky130_fd_sc_hd__nor4_1)
+  17.4000   84.6389 v _6286_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.0000   84.6389 v _10321_/D (sky130_fd_sc_hd__dfxtp_1)
+            84.6389   data arrival time
+
+  10.0000   10.0000   clock clk (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+            10.0000 ^ _10321_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -3.2516    6.7484   library setup time
+             6.7484   data required time
+-------------------------------------------------------------
+             6.7484   data required time
+           -84.6389   data arrival time
+-------------------------------------------------------------
+           -77.8905   slack (VIOLATED)
+
+
+=== HOLD (min) ===
+Startpoint: _9423_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _10265_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _9423_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   1.4545    1.4545 v _9423_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.0000    1.4545 v _10265_/D (sky130_fd_sc_hd__dfxtp_1)
+             1.4545   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _10265_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.3751   -0.3751   library hold time
+            -0.3751   data required time
+-------------------------------------------------------------
+            -0.3751   data required time
+            -1.4545   data arrival time
+-------------------------------------------------------------
+             1.8296   slack (MET)
+
+
+=== SUMMARY ===
+worst slack max -77.8905
+worst slack min 1.8296
+wns max -77.8905
+wns min 0.0000
+tns max -40451.4297
+tns min 0.0000
