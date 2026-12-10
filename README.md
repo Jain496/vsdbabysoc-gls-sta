@@ -178,7 +178,7 @@ A hold violation is more dangerous on real silicon than a setup violation, mainl
 ---
 
 ## 8. Conclusion
-**(Replace this paragraph with your own words before uploading.)** The hand prediction (setup = reference + 3.35 ns, hold = reference - 0.10 ns) matched OpenSTA exactly at all 13 corners, including -11.0515 ns and +0.8053 ns at ss_100C_1v40, so there was no difference to explain for worst slack and WNS. It worked because the worst path is a fixed register-to-register path, the clock is ideal and the cell delays do not depend on the SDC. TNS was the exception: it improved from -9215.72 ns to -6260.36 ns, which a single shift of the worst slack cannot predict, because it sums every failing endpoint. The large violations at the ss corners come from an unbuffered post-synthesis netlist with fanouts above 250, and the prediction would not hold with a propagated clock or if the worst path changed.
+The hand prediction (setup = reference + 3.35 ns, hold = reference - 0.10 ns) matched OpenSTA exactly at all 13 corners, including -11.0515 ns and +0.8053 ns at ss_100C_1v40, so there was no difference to explain for worst slack and WNS. It worked because the worst path is a fixed register-to-register path, the clock is ideal and the cell delays do not depend on the SDC. TNS was the exception: it improved from -9215.72 ns to -6260.36 ns, which a single shift of the worst slack cannot predict, because it sums every failing endpoint. The large violations at the ss corners come from an unbuffered post-synthesis netlist with fanouts above 250, and the prediction would not hold with a propagated clock or if the worst path changed.
 
 ---
 
